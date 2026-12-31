@@ -1,6 +1,6 @@
 # Font Creator Studio 🖋️
 
-**Font Creator Studio** is an Android application for mobile font design, typography creation, and vector glyph editing. Created by **Gobinda Majumder**.
+**Font Creator Studio** is an Android application for mobile font design, typography creation, and vector glyph editing. Created by **Sheikh Farid Sobuj**.
 
 ---
 

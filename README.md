@@ -67,5 +67,6 @@ FontCreator/
 
 ## 👨‍💻 Developer & Credits
 
-* **Developer:** Gobinda Majumder
+* **Developer:** Sheikh Farid Sobuj
+* **Code Owner:** Gobinda Majumder
 * **CDN Libraries:** [opentype.js](https://github.com/opentypejs/opentype.js) & [FontAwesome](https://fontawesome.com)
